@@ -1,0 +1,12 @@
+# Google ADK
+google-adk>=1.17.0
+
+# Google Sheets API
+gspread>=6.0.0
+google-auth>=2.28.0
+
+# Gráficos
+matplotlib>=3.8.0
+
+# Utilidades
+python-dotenv>=1.0.0
